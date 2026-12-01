@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Super Typer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Atkinson+Hyperlegible+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <section id="menu">
+      <a id="home" href="../">⬅ All games</a>
+      <h1 id="title"></h1>
+      <p id="intro"></p>
+      <h2>Pick your colour</h2>
+      <div id="inks" class="swatches"></div>
+      <h2>Pick a level</h2>
+      <div id="levels"></div>
+    </section>
+
+    <section id="play" hidden>
+      <header>
+        <button id="back">⬅ Levels</button>
+        <span id="level-name"></span>
+        <button id="hint-button" aria-pressed="false">💡 Hints</button>
+      </header>
+      <div id="lines">
+        <div class="line" id="want" aria-label="Type this"></div>
+        <div class="line" id="got" aria-label="What you've typed"></div>
+      </div>
+      <p id="caps" hidden></p>
+      <div id="done" hidden>
+        <p id="done-message"></p>
+        <p id="stars"></p>
+        <div class="row">
+          <button id="again">Play again ↵</button>
+          <button id="levels-button">Levels</button>
+        </div>
+      </div>
+      <div id="hint" hidden>
+        <p id="how"></p>
+        <div id="keyboard"></div>
+        <div id="legend"></div>
+        <div id="kb-settings">
+          <label>Keyboard <select id="kb-layout"></select></label>
+          <label>Shape <select id="kb-shape"></select></label>
+          <label>Computer <select id="kb-platform"></select></label>
+        </div>
+      </div>
+      <input id="catcher" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type here" />
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

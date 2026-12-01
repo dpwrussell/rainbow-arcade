@@ -4,7 +4,8 @@
   "type": "module",
   "description": "The Rainbow Arcade: games we made together",
   "workspaces": [
-    "maze"
+    "maze",
+    "typing"
   ],
   "scripts": {
     "test": "npm test --workspaces --if-present",

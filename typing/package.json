@@ -1,0 +1,27 @@
+{
+  "name": "typing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Type the words and fill the line with colour!",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "game": {
+    "title": "Super Typer",
+    "description": "Type the words and fill the line with colour!",
+    "icon": "⌨️"
+  },
+  "devDependencies": {
+    "@types/canvas-confetti": "^1.9.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4"
+  }
+}

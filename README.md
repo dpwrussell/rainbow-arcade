@@ -5,6 +5,7 @@ Games we're making together. Each folder is one game:
 | Folder | Game |
 |---|---|
 | [`maze/`](maze/) | **Amazing Maze**: collect the rainbow gem, then find the way out |
+| [`typing/`](typing/) | **Super Typer**: learn to type, with a hint keyboard that shows which finger to use |
 
 ## Running
 
@@ -27,5 +28,7 @@ Pushing to `main` publishes the site to GitHub Pages automatically (`.github/wor
    ```
    The `icon` can be an emoji or a picture file from the game's build.
 2. Add the folder name to `workspaces` in the top-level `package.json`.
+
+Shared code for every game lives in `shared/`. For example, `shared/lockdown.ts` turns off zooming and text selection.
 
 `scripts/build-site.mjs` puts each game at `/<folder>/` and adds a card for it to the index page (`index.html`).
